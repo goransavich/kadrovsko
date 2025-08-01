@@ -1,0 +1,3 @@
+
+
+Greška prilikom brisanja zaposlenog! - ZaposleniModel.delete_zaposleni, 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`kadrovsko`.`odredjeno`, CONSTRAINT `id_zaposlenog_odredjeno` FOREIGN KEY (`id_zaposlenog_odredjeno`) REFERENCES `zaposleni` (`idzaposleni`)) ,28.07.2025.
